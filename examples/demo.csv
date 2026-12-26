@@ -1,0 +1,9 @@
+id,text,gold,v1,v2,v3,v4,v5,v6
+K01,배송지를 바꿔 줘,edit,edit,edit,edit,edit,edit,edit
+K02,배송지를 바꾸지 마,stop_edit,stop_edit,stop_edit,stop_edit,stop_edit,edit,edit
+K03,배송지가 어디였지,query,edit,edit,query,edit,edit,query
+K04,메모를 지워 줘,delete,delete,delete,delete,delete,delete,query
+K05,메모를 지우지 마,stop_delete,delete,delete,delete,delete,delete,delete
+K06,메모를 지웠니,query,query,query,query,delete,delete,delete
+K07,표 제목은 그대로 둬,stop_edit,edit,query,edit,edit,query,query
+K08,표 제목을 알려 줘,query,query,query,query,query,query,query

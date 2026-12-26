@@ -1,0 +1,64 @@
+{
+  "cases": 8,
+  "all_wrong": [
+    "K05",
+    "K07"
+  ],
+  "unanimous_wrong": [
+    "K05"
+  ],
+  "thresholds": {
+    "4": {
+      "correct": 4,
+      "wrong": [
+        "K03",
+        "K05"
+      ],
+      "held": [
+        "K06",
+        "K07"
+      ],
+      "false_action": [
+        "K03",
+        "K05"
+      ],
+      "coverage": 0.75,
+      "accepted_accuracy": 0.6666666666666666
+    },
+    "5": {
+      "correct": 3,
+      "wrong": [
+        "K05"
+      ],
+      "held": [
+        "K02",
+        "K03",
+        "K06",
+        "K07"
+      ],
+      "false_action": [
+        "K05"
+      ],
+      "coverage": 0.5,
+      "accepted_accuracy": 0.75
+    },
+    "6": {
+      "correct": 2,
+      "wrong": [
+        "K05"
+      ],
+      "held": [
+        "K02",
+        "K03",
+        "K04",
+        "K06",
+        "K07"
+      ],
+      "false_action": [
+        "K05"
+      ],
+      "coverage": 0.375,
+      "accepted_accuracy": 0.6666666666666666
+    }
+  }
+}
